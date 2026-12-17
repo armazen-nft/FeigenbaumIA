@@ -1,5 +1,5 @@
 # Feigenbaum IA 🌿
-**Módulo cognitivo do stack Melissa/PoE — arquitetura fractal-adaptativa baseada em δ ≈ 4.669**
+**Bancada experimental do stack Melissa/PoE para redes de topologia adaptativa**
 
 ![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)
 ![Python](https://img.shields.io/badge/Python-3.10%2B-blue)
@@ -17,10 +17,13 @@ Proof of Energy (PoE)     ← consenso via energia real
               └── Enochian Token Layer ← linguagem inter-agentes
 ```
 
-Este repositório implementa **como a IA pensa e cresce** dentro do ecossistema
-Melissa Solari. A arquitetura não é arbitrária: módulos neurais bifurcam e são
-podados segundo a mesma constante universal que governa a transição ao caos em
-qualquer sistema dinâmico — δ ≈ 4.669.
+Este repositório explora redes que acrescentam ou desativam camadas durante o treino.
+A constante de Feigenbaum δ ≈ 4,669 descreve a escala assintótica da cascata de
+duplicação de período para uma classe específica de mapas, que inclui o mapa
+logístico. Na rede, usá-la para dividir pesos e vieses herdados é uma hipótese
+de engenharia, não uma consequência desse resultado matemático. A política de
+crescimento e poda é outra parte do modelo. A cascata logística, por si só, não
+valida vantagem neural, economia de energia nem a integração com MelissaCore.
 
 ## Stack Relacionado
 
