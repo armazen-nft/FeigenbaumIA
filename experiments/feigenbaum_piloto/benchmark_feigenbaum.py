@@ -101,7 +101,7 @@ class MLP:
                     event["gradiente_l2_primeiro_lote"] = float(np.linalg.norm(gw))
                 distance = float(np.linalg.norm(l.w - w0) + np.linalg.norm(l.b - b0))
                 if distance > 0.0:
-                    event["primeira_atualizacao_l1_dos_l2"] = distance
+                    event["primeira_atualizacao_soma_normas_l2"] = distance
                     event["primeira_atualizacao_passo_local"] = l.step
                     del self.pending[l.serial]
             grad = dx
@@ -125,7 +125,7 @@ class MLP:
                 event = {"passo": step, "evento": "crescimento", "id": child.serial,
                          "pai": parent.serial, "entropia": parent.entropy,
                          "gradiente_l2_primeiro_lote": None,
-                         "primeira_atualizacao_l1_dos_l2": None,
+                         "primeira_atualizacao_soma_normas_l2": None,
                          "primeira_atualizacao_passo_local": None}
                 self.events.append(event)
                 self.pending[child.serial] = (child.w.copy(), child.b.copy(), event)
