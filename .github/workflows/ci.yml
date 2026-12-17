@@ -37,9 +37,4 @@ jobs:
         run: PYTHONPATH=. python experiments/phase1_demo.py
 
       - name: Smoke test Phase 2
-        run: |
-          PYTHONPATH=. python -c "
-from experiments.phase2_demo import run
-run(epochs=2)
-print('Phase 2 smoke test OK')
-"
+        run: PYTHONPATH=. python -c "from experiments.phase2_demo import run; run(epochs=2)"
