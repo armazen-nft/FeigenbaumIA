@@ -1,0 +1,2562 @@
+{
+  "schema": "poe-feigenbaum-piloto-0.1",
+  "python": "3.12.16",
+  "numpy": "2.3.5",
+  "seeds": [
+    101,
+    202,
+    303,
+    404,
+    505
+  ],
+  "tarefas": [
+    "xor",
+    "linear"
+  ],
+  "teto_parametros_registrados": 758,
+  "teto_macs_proxy_treino": 12000000,
+  "macs_proxy_definicao": "3 * tamanho_lote * soma_de_conexoes_lineares_ativas",
+  "energia_medida": false,
+  "resumo": [
+    {
+      "tarefa": "xor",
+      "braco": "fixa-inicial",
+      "media_acuracia_balanceada": 0.9440656225173519,
+      "media_passos": 315.0,
+      "crescimentos": 0,
+      "crescimentos_com_atualizacao": 0
+    },
+    {
+      "tarefa": "xor",
+      "braco": "fixa-maxima",
+      "media_acuracia_balanceada": 0.8041531111974543,
+      "media_passos": 119.0,
+      "crescimentos": 0,
+      "crescimentos_com_atualizacao": 0
+    },
+    {
+      "tarefa": "xor",
+      "braco": "adaptativa-k1",
+      "media_acuracia_balanceada": 0.7003121105090061,
+      "media_passos": 128.0,
+      "crescimentos": 15,
+      "crescimentos_com_atualizacao": 15
+    },
+    {
+      "tarefa": "xor",
+      "braco": "adaptativa-k2",
+      "media_acuracia_balanceada": 0.5684563591437645,
+      "media_passos": 128.0,
+      "crescimentos": 15,
+      "crescimentos_com_atualizacao": 15
+    },
+    {
+      "tarefa": "xor",
+      "braco": "adaptativa-delta",
+      "media_acuracia_balanceada": 0.5249247335517904,
+      "media_passos": 128.0,
+      "crescimentos": 15,
+      "crescimentos_com_atualizacao": 15
+    },
+    {
+      "tarefa": "xor",
+      "braco": "adaptativa-k8",
+      "media_acuracia_balanceada": 0.5236066548629362,
+      "media_passos": 128.0,
+      "crescimentos": 15,
+      "crescimentos_com_atualizacao": 15
+    },
+    {
+      "tarefa": "linear",
+      "braco": "fixa-inicial",
+      "media_acuracia_balanceada": 0.9901266221478918,
+      "media_passos": 315.0,
+      "crescimentos": 0,
+      "crescimentos_com_atualizacao": 0
+    },
+    {
+      "tarefa": "linear",
+      "braco": "fixa-maxima",
+      "media_acuracia_balanceada": 0.9715298195844435,
+      "media_passos": 119.0,
+      "crescimentos": 0,
+      "crescimentos_com_atualizacao": 0
+    },
+    {
+      "tarefa": "linear",
+      "braco": "adaptativa-k1",
+      "media_acuracia_balanceada": 0.9641687403822331,
+      "media_passos": 128.0,
+      "crescimentos": 15,
+      "crescimentos_com_atualizacao": 15
+    },
+    {
+      "tarefa": "linear",
+      "braco": "adaptativa-k2",
+      "media_acuracia_balanceada": 0.9630925439628403,
+      "media_passos": 128.0,
+      "crescimentos": 15,
+      "crescimentos_com_atualizacao": 15
+    },
+    {
+      "tarefa": "linear",
+      "braco": "adaptativa-delta",
+      "media_acuracia_balanceada": 0.9576330085176815,
+      "media_passos": 128.0,
+      "crescimentos": 15,
+      "crescimentos_com_atualizacao": 15
+    },
+    {
+      "tarefa": "linear",
+      "braco": "adaptativa-k8",
+      "media_acuracia_balanceada": 0.9602041336310603,
+      "media_passos": 128.0,
+      "crescimentos": 15,
+      "crescimentos_com_atualizacao": 15
+    }
+  ],
+  "comparacoes_pareadas": [
+    {
+      "tarefa": "xor",
+      "comparador": "fixa-inicial",
+      "delta_menos_comparador_pp_por_semente": [
+        -45.21108323333697,
+        -45.272549232945266,
+        -38.35164835164835,
+        -39.38204536194486,
+        -41.353118302905344
+      ],
+      "media_pp": -41.91408889655615
+    },
+    {
+      "tarefa": "xor",
+      "comparador": "fixa-maxima",
+      "delta_menos_comparador_pp_por_semente": [
+        -24.610014181302496,
+        -28.8026330105538,
+        -33.58160358160358,
+        -21.432839875050934,
+        -31.187098174321136
+      ],
+      "media_pp": -27.922837764566385
+    },
+    {
+      "tarefa": "xor",
+      "comparador": "adaptativa-k1",
+      "delta_menos_comparador_pp_por_semente": [
+        -15.45761972291917,
+        -26.120661516701116,
+        -18.770858770858755,
+        -3.1685454298519655,
+        -24.17600303827686
+      ],
+      "media_pp": -17.538737695721572
+    },
+    {
+      "tarefa": "xor",
+      "comparador": "adaptativa-k2",
+      "delta_menos_comparador_pp_por_semente": [
+        0.0,
+        -20.62615602219563,
+        -4.884004884004877,
+        2.6646747249762237,
+        1.0796733852372342
+      ],
+      "media_pp": -4.3531625591974095
+    },
+    {
+      "tarefa": "xor",
+      "comparador": "adaptativa-k8",
+      "delta_menos_comparador_pp_por_semente": [
+        0.0,
+        0.0,
+        -0.37851037851037717,
+        -1.100095069944318,
+        2.1376447928817544
+      ],
+      "media_pp": 0.13180786888541185
+    },
+    {
+      "tarefa": "linear",
+      "comparador": "fixa-inicial",
+      "delta_menos_comparador_pp_por_semente": [
+        -5.497382198952883,
+        -1.3189318280503626,
+        -1.5326715392167567,
+        -4.440374440374439,
+        -3.4574468085106447
+      ],
+      "media_pp": -3.249361363021017
+    },
+    {
+      "tarefa": "linear",
+      "comparador": "fixa-maxima",
+      "delta_menos_comparador_pp_por_semente": [
+        -2.3722974256028984,
+        1.0638297872340385,
+        -1.328133522417363,
+        -2.6617826617826745,
+        -1.6500217108119886
+      ],
+      "media_pp": -1.3896811066761772
+    },
+    {
+      "tarefa": "linear",
+      "comparador": "adaptativa-k1",
+      "delta_menos_comparador_pp_por_semente": [
+        -1.05254591324635,
+        0.966131133304382,
+        -0.8045161994109207,
+        -2.1001221001221038,
+        -0.2768128528007008
+      ],
+      "media_pp": -0.6535731864551386
+    },
+    {
+      "tarefa": "linear",
+      "comparador": "adaptativa-k2",
+      "delta_menos_comparador_pp_por_semente": [
+        -1.5706806282722474,
+        -0.5536257056013905,
+        -0.07636085960510686,
+        -0.5291005291005346,
+        0.0
+      ],
+      "media_pp": -0.5459535445158559
+    },
+    {
+      "tarefa": "linear",
+      "comparador": "adaptativa-k8",
+      "delta_menos_comparador_pp_por_semente": [
+        -1.308900523560208,
+        0.25510204081632404,
+        -0.24271844660194164,
+        -0.5209605209605228,
+        0.5319148936170137
+      ],
+      "media_pp": -0.25711251133786694
+    }
+  ],
+  "rodadas": [
+    {
+      "braco": "fixa-inicial",
+      "semente": 101,
+      "tarefa": "xor",
+      "divisor": null,
+      "acuracia": 0.953125,
+      "acuracia_balanceada": 0.9521108323333697,
+      "contagem_teste_por_classe": [
+        206,
+        178
+      ],
+      "passos": 315,
+      "macs_proxy_treino": 11975040,
+      "segundos_treino": 0.03921408499999757,
+      "parametros_registrados": 290,
+      "camadas_vivas_finais": 1,
+      "eventos": []
+    },
+    {
+      "braco": "fixa-maxima",
+      "semente": 101,
+      "tarefa": "xor",
+      "divisor": null,
+      "acuracia": 0.7447916666666666,
+      "acuracia_balanceada": 0.746100141813025,
+      "contagem_teste_por_classe": [
+        206,
+        178
+      ],
+      "passos": 119,
+      "macs_proxy_treino": 11926656,
+      "segundos_treino": 0.02610315400001184,
+      "parametros_registrados": 758,
+      "camadas_vivas_finais": 4,
+      "eventos": []
+    },
+    {
+      "braco": "adaptativa-k1",
+      "semente": 101,
+      "tarefa": "xor",
+      "divisor": 1.0,
+      "acuracia": 0.6666666666666666,
+      "acuracia_balanceada": 0.6545761972291917,
+      "contagem_teste_por_classe": [
+        206,
+        178
+      ],
+      "passos": 128,
+      "macs_proxy_treino": 11999232,
+      "segundos_treino": 0.032335961000001134,
+      "parametros_registrados": 758,
+      "camadas_vivas_finais": 4,
+      "eventos": [
+        {
+          "passo": 8,
+          "evento": "crescimento",
+          "id": 1,
+          "pai": 0,
+          "entropia": 0.9946331263355019,
+          "gradiente_l2_primeiro_lote": 0.016175890567388693,
+          "primeira_atualizacao_soma_normas_l2": 0.02895414496923048,
+          "primeira_atualizacao_passo_local": 1
+        },
+        {
+          "passo": 16,
+          "evento": "crescimento",
+          "id": 2,
+          "pai": 0,
+          "entropia": 0.9954242224400099,
+          "gradiente_l2_primeiro_lote": 0.002518381396336896,
+          "primeira_atualizacao_soma_normas_l2": 0.023221984917425442,
+          "primeira_atualizacao_passo_local": 1
+        },
+        {
+          "passo": 16,
+          "evento": "crescimento",
+          "id": 3,
+          "pai": 1,
+          "entropia": 0.9971796599363255,
+          "gradiente_l2_primeiro_lote": 0.006140951802417744,
+          "primeira_atualizacao_soma_normas_l2": 0.02309137698451246,
+          "primeira_atualizacao_passo_local": 1
+        }
+      ]
+    },
+    {
+      "braco": "adaptativa-k2",
+      "semente": 101,
+      "tarefa": "xor",
+      "divisor": 2.0,
+      "acuracia": 0.5364583333333334,
+      "acuracia_balanceada": 0.5,
+      "contagem_teste_por_classe": [
+        206,
+        178
+      ],
+      "passos": 128,
+      "macs_proxy_treino": 11999232,
+      "segundos_treino": 0.03586918500000991,
+      "parametros_registrados": 758,
+      "camadas_vivas_finais": 4,
+      "eventos": [
+        {
+          "passo": 8,
+          "evento": "crescimento",
+          "id": 1,
+          "pai": 0,
+          "entropia": 0.9946331263355019,
+          "gradiente_l2_primeiro_lote": 0.012681694284757173,
+          "primeira_atualizacao_soma_normas_l2": 0.028955052368722586,
+          "primeira_atualizacao_passo_local": 1
+        },
+        {
+          "passo": 16,
+          "evento": "crescimento",
+          "id": 2,
+          "pai": 0,
+          "entropia": 0.9953740809797008,
+          "gradiente_l2_primeiro_lote": 0.00025420678249890246,
+          "primeira_atualizacao_soma_normas_l2": 0.02376578852153337,
+          "primeira_atualizacao_passo_local": 1
+        },
+        {
+          "passo": 16,
+          "evento": "crescimento",
+          "id": 3,
+          "pai": 1,
+          "entropia": 0.9993451389925073,
+          "gradiente_l2_primeiro_lote": 0.0018544097754806632,
+          "primeira_atualizacao_soma_normas_l2": 0.025343337937095187,
+          "primeira_atualizacao_passo_local": 1
+        }
+      ]
+    },
+    {
+      "braco": "adaptativa-delta",
+      "semente": 101,
+      "tarefa": "xor",
+      "divisor": 4.66920160910299,
+      "acuracia": 0.5364583333333334,
+      "acuracia_balanceada": 0.5,
+      "contagem_teste_por_classe": [
+        206,
+        178
+      ],
+      "passos": 128,
+      "macs_proxy_treino": 11999232,
+      "segundos_treino": 0.0326796310000077,
+      "parametros_registrados": 758,
+      "camadas_vivas_finais": 4,
+      "eventos": [
+        {
+          "passo": 8,
+          "evento": "crescimento",
+          "id": 1,
+          "pai": 0,
+          "entropia": 0.9946331263355019,
+          "gradiente_l2_primeiro_lote": 0.010726417244038156,
+          "primeira_atualizacao_soma_normas_l2": 0.028954901640404658,
+          "primeira_atualizacao_passo_local": 1
+        },
+        {
+          "passo": 16,
+          "evento": "crescimento",
+          "id": 2,
+          "pai": 0,
+          "entropia": 0.9953639269455841,
+          "gradiente_l2_primeiro_lote": 2.1654031629665202e-05,
+          "primeira_atualizacao_soma_normas_l2": 0.022817213461044063,
+          "primeira_atualizacao_passo_local": 1
+        },
+        {
+          "passo": 16,
+          "evento": "crescimento",
+          "id": 3,
+          "pai": 1,
+          "entropia": 0.9998857801170381,
+          "gradiente_l2_primeiro_lote": 0.000617932810853793,
+          "primeira_atualizacao_soma_normas_l2": 0.023128276579320855,
+          "primeira_atualizacao_passo_local": 1
+        }
+      ]
+    },
+    {
+      "braco": "adaptativa-k8",
+      "semente": 101,
+      "tarefa": "xor",
+      "divisor": 8.0,
+      "acuracia": 0.5364583333333334,
+      "acuracia_balanceada": 0.5,
+      "contagem_teste_por_classe": [
+        206,
+        178
+      ],
+      "passos": 128,
+      "macs_proxy_treino": 11999232,
+      "segundos_treino": 0.03251078499999949,
+      "parametros_registrados": 758,
+      "camadas_vivas_finais": 4,
+      "eventos": [
+        {
+          "passo": 8,
+          "evento": "crescimento",
+          "id": 1,
+          "pai": 0,
+          "entropia": 0.9946331263355019,
+          "gradiente_l2_primeiro_lote": 0.010127909223052874,
+          "primeira_atualizacao_soma_normas_l2": 0.02895475911322582,
+          "primeira_atualizacao_passo_local": 1
+        },
+        {
+          "passo": 16,
+          "evento": "crescimento",
+          "id": 2,
+          "pai": 0,
+          "entropia": 0.9953636600257296,
+          "gradiente_l2_primeiro_lote": 4.215465143776197e-06,
+          "primeira_atualizacao_soma_normas_l2": 0.02156891476172016,
+          "primeira_atualizacao_passo_local": 1
+        },
+        {
+          "passo": 16,
+          "evento": "crescimento",
+          "id": 3,
+          "pai": 1,
+          "entropia": 0.9999596312553014,
+          "gradiente_l2_primeiro_lote": 0.0003507557751691454,
+          "primeira_atualizacao_soma_normas_l2": 0.02310158879178335,
+          "primeira_atualizacao_passo_local": 1
+        }
+      ]
+    },
+    {
+      "braco": "fixa-inicial",
+      "semente": 202,
+      "tarefa": "xor",
+      "divisor": null,
+      "acuracia": 0.953125,
+      "acuracia_balanceada": 0.9527254923294527,
+      "contagem_teste_por_classe": [
+        182,
+        202
+      ],
+      "passos": 315,
+      "macs_proxy_treino": 11975040,
+      "segundos_treino": 0.038980430999998816,
+      "parametros_registrados": 290,
+      "camadas_vivas_finais": 1,
+      "eventos": []
+    },
+    {
+      "braco": "fixa-maxima",
+      "semente": 202,
+      "tarefa": "xor",
+      "divisor": null,
+      "acuracia": 0.7838541666666666,
+      "acuracia_balanceada": 0.788026330105538,
+      "contagem_teste_por_classe": [
+        182,
+        202
+      ],
+      "passos": 119,
+      "macs_proxy_treino": 11926656,
+      "segundos_treino": 0.02842423399999916,
+      "parametros_registrados": 758,
+      "camadas_vivas_finais": 4,
+      "eventos": []
+    },
+    {
+      "braco": "adaptativa-k1",
+      "semente": 202,
+      "tarefa": "xor",
+      "divisor": 1.0,
+      "acuracia": 0.7682291666666666,
+      "acuracia_balanceada": 0.7612066151670112,
+      "contagem_teste_por_classe": [
+        182,
+        202
+      ],
+      "passos": 128,
+      "macs_proxy_treino": 11999232,
+      "segundos_treino": 0.03406165200000544,
+      "parametros_registrados": 758,
+      "camadas_vivas_finais": 4,
+      "eventos": [
+        {
+          "passo": 8,
+          "evento": "crescimento",
+          "id": 1,
+          "pai": 0,
+          "entropia": 0.9977023254546679,
+          "gradiente_l2_primeiro_lote": 0.035688026691758,
+          "primeira_atualizacao_soma_normas_l2": 0.04597612479870182,
+          "primeira_atualizacao_passo_local": 1
+        },
+        {
+          "passo": 16,
+          "evento": "crescimento",
+          "id": 2,
+          "pai": 0,
+          "entropia": 0.9970006862381909,
+          "gradiente_l2_primeiro_lote": 0.011064162037192406,
+          "primeira_atualizacao_soma_normas_l2": 0.04388147255329891,
+          "primeira_atualizacao_passo_local": 1
+        },
+        {
+          "passo": 16,
+          "evento": "crescimento",
+          "id": 3,
+          "pai": 1,
+          "entropia": 0.9986284654576737,
+          "gradiente_l2_primeiro_lote": 0.01789360540962539,
+          "primeira_atualizacao_soma_normas_l2": 0.040795312407236266,
+          "primeira_atualizacao_passo_local": 1
+        }
+      ]
+    },
+    {
+      "braco": "adaptativa-k2",
+      "semente": 202,
+      "tarefa": "xor",
+      "divisor": 2.0,
+      "acuracia": 0.7161458333333334,
+      "acuracia_balanceada": 0.7062615602219563,
+      "contagem_teste_por_classe": [
+        182,
+        202
+      ],
+      "passos": 128,
+      "macs_proxy_treino": 11999232,
+      "segundos_treino": 0.034509468999999626,
+      "parametros_registrados": 758,
+      "camadas_vivas_finais": 4,
+      "eventos": [
+        {
+          "passo": 8,
+          "evento": "crescimento",
+          "id": 1,
+          "pai": 0,
+          "entropia": 0.9977023254546679,
+          "gradiente_l2_primeiro_lote": 0.03839613652117134,
+          "primeira_atualizacao_soma_normas_l2": 0.04597716223320041,
+          "primeira_atualizacao_passo_local": 1
+        },
+        {
+          "passo": 16,
+          "evento": "crescimento",
+          "id": 2,
+          "pai": 0,
+          "entropia": 0.9970414785061128,
+          "gradiente_l2_primeiro_lote": 0.0010197853947786844,
+          "primeira_atualizacao_soma_normas_l2": 0.0420344683784258,
+          "primeira_atualizacao_passo_local": 1
+        },
+        {
+          "passo": 16,
+          "evento": "crescimento",
+          "id": 3,
+          "pai": 1,
+          "entropia": 0.9997203817772253,
+          "gradiente_l2_primeiro_lote": 0.005614379866827397,
+          "primeira_atualizacao_soma_normas_l2": 0.03936552370736508,
+          "primeira_atualizacao_passo_local": 1
+        }
+      ]
+    },
+    {
+      "braco": "adaptativa-delta",
+      "semente": 202,
+      "tarefa": "xor",
+      "divisor": 4.66920160910299,
+      "acuracia": 0.4739583333333333,
+      "acuracia_balanceada": 0.5,
+      "contagem_teste_por_classe": [
+        182,
+        202
+      ],
+      "passos": 128,
+      "macs_proxy_treino": 11999232,
+      "segundos_treino": 0.03618236799999863,
+      "parametros_registrados": 758,
+      "camadas_vivas_finais": 4,
+      "eventos": [
+        {
+          "passo": 8,
+          "evento": "crescimento",
+          "id": 1,
+          "pai": 0,
+          "entropia": 0.9977023254546679,
+          "gradiente_l2_primeiro_lote": 0.04006632137475793,
+          "primeira_atualizacao_soma_normas_l2": 0.04597747140035696,
+          "primeira_atualizacao_passo_local": 1
+        },
+        {
+          "passo": 16,
+          "evento": "crescimento",
+          "id": 2,
+          "pai": 0,
+          "entropia": 0.9971379882419831,
+          "gradiente_l2_primeiro_lote": 9.134062515625673e-05,
+          "primeira_atualizacao_soma_normas_l2": 0.03646274310856306,
+          "primeira_atualizacao_passo_local": 1
+        },
+        {
+          "passo": 16,
+          "evento": "crescimento",
+          "id": 3,
+          "pai": 1,
+          "entropia": 0.9999288182513113,
+          "gradiente_l2_primeiro_lote": 0.001942432838587401,
+          "primeira_atualizacao_soma_normas_l2": 0.034393065632310996,
+          "primeira_atualizacao_passo_local": 1
+        }
+      ]
+    },
+    {
+      "braco": "adaptativa-k8",
+      "semente": 202,
+      "tarefa": "xor",
+      "divisor": 8.0,
+      "acuracia": 0.4739583333333333,
+      "acuracia_balanceada": 0.5,
+      "contagem_teste_por_classe": [
+        182,
+        202
+      ],
+      "passos": 128,
+      "macs_proxy_treino": 11999232,
+      "segundos_treino": 0.0391721119999886,
+      "parametros_registrados": 758,
+      "camadas_vivas_finais": 4,
+      "eventos": [
+        {
+          "passo": 8,
+          "evento": "crescimento",
+          "id": 1,
+          "pai": 0,
+          "entropia": 0.9977023254546679,
+          "gradiente_l2_primeiro_lote": 0.04060317288987056,
+          "primeira_atualizacao_soma_normas_l2": 0.045977532309888214,
+          "primeira_atualizacao_passo_local": 1
+        },
+        {
+          "passo": 16,
+          "evento": "crescimento",
+          "id": 2,
+          "pai": 0,
+          "entropia": 0.9971992210115797,
+          "gradiente_l2_primeiro_lote": 2.2076341583862053e-05,
+          "primeira_atualizacao_soma_normas_l2": 0.033698322067909035,
+          "primeira_atualizacao_passo_local": 1
+        },
+        {
+          "passo": 16,
+          "evento": "crescimento",
+          "id": 3,
+          "pai": 1,
+          "entropia": 0.9999350774681728,
+          "gradiente_l2_primeiro_lote": 0.001085502069472238,
+          "primeira_atualizacao_soma_normas_l2": 0.03230412969779818,
+          "primeira_atualizacao_passo_local": 1
+        }
+      ]
+    },
+    {
+      "braco": "fixa-inicial",
+      "semente": 303,
+      "tarefa": "xor",
+      "divisor": null,
+      "acuracia": 0.9322916666666666,
+      "acuracia_balanceada": 0.9323565323565324,
+      "contagem_teste_por_classe": [
+        195,
+        189
+      ],
+      "passos": 315,
+      "macs_proxy_treino": 11975040,
+      "segundos_treino": 0.04486050100000227,
+      "parametros_registrados": 290,
+      "camadas_vivas_finais": 1,
+      "eventos": []
+    },
+    {
+      "braco": "fixa-maxima",
+      "semente": 303,
+      "tarefa": "xor",
+      "divisor": null,
+      "acuracia": 0.8854166666666666,
+      "acuracia_balanceada": 0.8846560846560847,
+      "contagem_teste_por_classe": [
+        195,
+        189
+      ],
+      "passos": 119,
+      "macs_proxy_treino": 11926656,
+      "segundos_treino": 0.03252096199999244,
+      "parametros_registrados": 758,
+      "camadas_vivas_finais": 4,
+      "eventos": []
+    },
+    {
+      "braco": "adaptativa-k1",
+      "semente": 303,
+      "tarefa": "xor",
+      "divisor": 1.0,
+      "acuracia": 0.7369791666666666,
+      "acuracia_balanceada": 0.7365486365486364,
+      "contagem_teste_por_classe": [
+        195,
+        189
+      ],
+      "passos": 128,
+      "macs_proxy_treino": 11999232,
+      "segundos_treino": 0.04195924200000434,
+      "parametros_registrados": 758,
+      "camadas_vivas_finais": 4,
+      "eventos": [
+        {
+          "passo": 8,
+          "evento": "crescimento",
+          "id": 1,
+          "pai": 0,
+          "entropia": 0.9985572432452396,
+          "gradiente_l2_primeiro_lote": 0.021515871616077424,
+          "primeira_atualizacao_soma_normas_l2": 0.03924960298114422,
+          "primeira_atualizacao_passo_local": 1
+        },
+        {
+          "passo": 16,
+          "evento": "crescimento",
+          "id": 2,
+          "pai": 0,
+          "entropia": 0.9987748340836593,
+          "gradiente_l2_primeiro_lote": 0.009218189760920861,
+          "primeira_atualizacao_soma_normas_l2": 0.035792575382988974,
+          "primeira_atualizacao_passo_local": 1
+        },
+        {
+          "passo": 16,
+          "evento": "crescimento",
+          "id": 3,
+          "pai": 1,
+          "entropia": 0.9981653611199256,
+          "gradiente_l2_primeiro_lote": 0.024067999440275236,
+          "primeira_atualizacao_soma_normas_l2": 0.03582446288716128,
+          "primeira_atualizacao_passo_local": 1
+        }
+      ]
+    },
+    {
+      "braco": "adaptativa-k2",
+      "semente": 303,
+      "tarefa": "xor",
+      "divisor": 2.0,
+      "acuracia": 0.6015625,
+      "acuracia_balanceada": 0.5976800976800977,
+      "contagem_teste_por_classe": [
+        195,
+        189
+      ],
+      "passos": 128,
+      "macs_proxy_treino": 11999232,
+      "segundos_treino": 0.03834530999999686,
+      "parametros_registrados": 758,
+      "camadas_vivas_finais": 4,
+      "eventos": [
+        {
+          "passo": 8,
+          "evento": "crescimento",
+          "id": 1,
+          "pai": 0,
+          "entropia": 0.9985572432452396,
+          "gradiente_l2_primeiro_lote": 0.021518664203317987,
+          "primeira_atualizacao_soma_normas_l2": 0.03924837402400827,
+          "primeira_atualizacao_passo_local": 1
+        },
+        {
+          "passo": 16,
+          "evento": "crescimento",
+          "id": 2,
+          "pai": 0,
+          "entropia": 0.9987763060450391,
+          "gradiente_l2_primeiro_lote": 0.0014176905684263842,
+          "primeira_atualizacao_soma_normas_l2": 0.030366056924220834,
+          "primeira_atualizacao_passo_local": 1
+        },
+        {
+          "passo": 16,
+          "evento": "crescimento",
+          "id": 3,
+          "pai": 1,
+          "entropia": 0.9994930741867446,
+          "gradiente_l2_primeiro_lote": 0.01287697712016326,
+          "primeira_atualizacao_soma_normas_l2": 0.026787243512001582,
+          "primeira_atualizacao_passo_local": 1
+        }
+      ]
+    },
+    {
+      "braco": "adaptativa-delta",
+      "semente": 303,
+      "tarefa": "xor",
+      "divisor": 4.66920160910299,
+      "acuracia": 0.5546875,
+      "acuracia_balanceada": 0.5488400488400489,
+      "contagem_teste_por_classe": [
+        195,
+        189
+      ],
+      "passos": 128,
+      "macs_proxy_treino": 11999232,
+      "segundos_treino": 0.035900982000001136,
+      "parametros_registrados": 758,
+      "camadas_vivas_finais": 4,
+      "eventos": [
+        {
+          "passo": 8,
+          "evento": "crescimento",
+          "id": 1,
+          "pai": 0,
+          "entropia": 0.9985572432452396,
+          "gradiente_l2_primeiro_lote": 0.02154956331102446,
+          "primeira_atualizacao_soma_normas_l2": 0.039247569058467546,
+          "primeira_atualizacao_passo_local": 1
+        },
+        {
+          "passo": 16,
+          "evento": "crescimento",
+          "id": 2,
+          "pai": 0,
+          "entropia": 0.9987763175217016,
+          "gradiente_l2_primeiro_lote": 0.0001577365551964119,
+          "primeira_atualizacao_soma_normas_l2": 0.02890677869043186,
+          "primeira_atualizacao_passo_local": 1
+        },
+        {
+          "passo": 16,
+          "evento": "crescimento",
+          "id": 3,
+          "pai": 1,
+          "entropia": 0.9998596239567998,
+          "gradiente_l2_primeiro_lote": 0.006046763501597343,
+          "primeira_atualizacao_soma_normas_l2": 0.02672339519669449,
+          "primeira_atualizacao_passo_local": 1
+        }
+      ]
+    },
+    {
+      "braco": "adaptativa-k8",
+      "semente": 303,
+      "tarefa": "xor",
+      "divisor": 8.0,
+      "acuracia": 0.5572916666666666,
+      "acuracia_balanceada": 0.5526251526251527,
+      "contagem_teste_por_classe": [
+        195,
+        189
+      ],
+      "passos": 128,
+      "macs_proxy_treino": 11999232,
+      "segundos_treino": 0.03923274299999946,
+      "parametros_registrados": 758,
+      "camadas_vivas_finais": 4,
+      "eventos": [
+        {
+          "passo": 8,
+          "evento": "crescimento",
+          "id": 1,
+          "pai": 0,
+          "entropia": 0.9985572432452396,
+          "gradiente_l2_primeiro_lote": 0.021563523075808447,
+          "primeira_atualizacao_soma_normas_l2": 0.039247285149422655,
+          "primeira_atualizacao_passo_local": 1
+        },
+        {
+          "passo": 16,
+          "evento": "crescimento",
+          "id": 2,
+          "pai": 0,
+          "entropia": 0.998753779056825,
+          "gradiente_l2_primeiro_lote": 5.108204139284016e-05,
+          "primeira_atualizacao_soma_normas_l2": 0.0284190674493308,
+          "primeira_atualizacao_passo_local": 1
+        },
+        {
+          "passo": 16,
+          "evento": "crescimento",
+          "id": 3,
+          "pai": 1,
+          "entropia": 0.9999162335029944,
+          "gradiente_l2_primeiro_lote": 0.003597579343655029,
+          "primeira_atualizacao_soma_normas_l2": 0.026576662021481023,
+          "primeira_atualizacao_passo_local": 1
+        }
+      ]
+    },
+    {
+      "braco": "fixa-inicial",
+      "semente": 404,
+      "tarefa": "xor",
+      "divisor": null,
+      "acuracia": 0.9479166666666666,
+      "acuracia_balanceada": 0.9482276246095341,
+      "contagem_teste_por_classe": [
+        185,
+        199
+      ],
+      "passos": 315,
+      "macs_proxy_treino": 11975040,
+      "segundos_treino": 0.038950545999995256,
+      "parametros_registrados": 290,
+      "camadas_vivas_finais": 1,
+      "eventos": []
+    },
+    {
+      "braco": "fixa-maxima",
+      "semente": 404,
+      "tarefa": "xor",
+      "divisor": null,
+      "acuracia": 0.765625,
+      "acuracia_balanceada": 0.7687355697405949,
+      "contagem_teste_por_classe": [
+        185,
+        199
+      ],
+      "passos": 119,
+      "macs_proxy_treino": 11926656,
+      "segundos_treino": 0.029577957000000765,
+      "parametros_registrados": 758,
+      "camadas_vivas_finais": 4,
+      "eventos": []
+    },
+    {
+      "braco": "adaptativa-k1",
+      "semente": 404,
+      "tarefa": "xor",
+      "divisor": 1.0,
+      "acuracia": 0.5885416666666666,
+      "acuracia_balanceada": 0.5860926252886052,
+      "contagem_teste_por_classe": [
+        185,
+        199
+      ],
+      "passos": 128,
+      "macs_proxy_treino": 11999232,
+      "segundos_treino": 0.0345749359999985,
+      "parametros_registrados": 758,
+      "camadas_vivas_finais": 4,
+      "eventos": [
+        {
+          "passo": 8,
+          "evento": "crescimento",
+          "id": 1,
+          "pai": 0,
+          "entropia": 0.9972632398977253,
+          "gradiente_l2_primeiro_lote": 0.045189456544373015,
+          "primeira_atualizacao_soma_normas_l2": 0.03853983514541257,
+          "primeira_atualizacao_passo_local": 1
+        },
+        {
+          "passo": 16,
+          "evento": "crescimento",
+          "id": 2,
+          "pai": 0,
+          "entropia": 0.9968097597642365,
+          "gradiente_l2_primeiro_lote": 0.02359972198388366,
+          "primeira_atualizacao_soma_normas_l2": 0.03174018480733406,
+          "primeira_atualizacao_passo_local": 1
+        },
+        {
+          "passo": 16,
+          "evento": "crescimento",
+          "id": 3,
+          "pai": 1,
+          "entropia": 0.996294897333619,
+          "gradiente_l2_primeiro_lote": 0.058411962424105894,
+          "primeira_atualizacao_soma_normas_l2": 0.02893719213785495,
+          "primeira_atualizacao_passo_local": 1
+        }
+      ]
+    },
+    {
+      "braco": "adaptativa-k2",
+      "semente": 404,
+      "tarefa": "xor",
+      "divisor": 2.0,
+      "acuracia": 0.5182291666666666,
+      "acuracia_balanceada": 0.5277604237403233,
+      "contagem_teste_por_classe": [
+        185,
+        199
+      ],
+      "passos": 128,
+      "macs_proxy_treino": 11999232,
+      "segundos_treino": 0.03195005599999945,
+      "parametros_registrados": 758,
+      "camadas_vivas_finais": 4,
+      "eventos": [
+        {
+          "passo": 8,
+          "evento": "crescimento",
+          "id": 1,
+          "pai": 0,
+          "entropia": 0.9972632398977253,
+          "gradiente_l2_primeiro_lote": 0.050300447134514654,
+          "primeira_atualizacao_soma_normas_l2": 0.038540228073546956,
+          "primeira_atualizacao_passo_local": 1
+        },
+        {
+          "passo": 16,
+          "evento": "crescimento",
+          "id": 2,
+          "pai": 0,
+          "entropia": 0.9967074299726512,
+          "gradiente_l2_primeiro_lote": 0.004402278306536074,
+          "primeira_atualizacao_soma_normas_l2": 0.030383784429914653,
+          "primeira_atualizacao_passo_local": 1
+        },
+        {
+          "passo": 16,
+          "evento": "crescimento",
+          "id": 3,
+          "pai": 1,
+          "entropia": 0.9988252713327258,
+          "gradiente_l2_primeiro_lote": 0.03313598870784527,
+          "primeira_atualizacao_soma_normas_l2": 0.028937134194936126,
+          "primeira_atualizacao_passo_local": 1
+        }
+      ]
+    },
+    {
+      "braco": "adaptativa-delta",
+      "semente": 404,
+      "tarefa": "xor",
+      "divisor": 4.66920160910299,
+      "acuracia": 0.5442708333333334,
+      "acuracia_balanceada": 0.5544071709900855,
+      "contagem_teste_por_classe": [
+        185,
+        199
+      ],
+      "passos": 128,
+      "macs_proxy_treino": 11999232,
+      "segundos_treino": 0.04182304299999373,
+      "parametros_registrados": 758,
+      "camadas_vivas_finais": 4,
+      "eventos": [
+        {
+          "passo": 8,
+          "evento": "crescimento",
+          "id": 1,
+          "pai": 0,
+          "entropia": 0.9972632398977253,
+          "gradiente_l2_primeiro_lote": 0.05330579137977549,
+          "primeira_atualizacao_soma_normas_l2": 0.038540178308801465,
+          "primeira_atualizacao_passo_local": 1
+        },
+        {
+          "passo": 16,
+          "evento": "crescimento",
+          "id": 2,
+          "pai": 0,
+          "entropia": 0.9966017947170387,
+          "gradiente_l2_primeiro_lote": 0.0006386079485221576,
+          "primeira_atualizacao_soma_normas_l2": 0.030110022286429037,
+          "primeira_atualizacao_passo_local": 1
+        },
+        {
+          "passo": 16,
+          "evento": "crescimento",
+          "id": 3,
+          "pai": 1,
+          "entropia": 0.9996143145701666,
+          "gradiente_l2_primeiro_lote": 0.014406319608636703,
+          "primeira_atualizacao_soma_normas_l2": 0.026790435232951503,
+          "primeira_atualizacao_passo_local": 1
+        }
+      ]
+    },
+    {
+      "braco": "adaptativa-k8",
+      "semente": 404,
+      "tarefa": "xor",
+      "divisor": 8.0,
+      "acuracia": 0.5546875,
+      "acuracia_balanceada": 0.5654081216895287,
+      "contagem_teste_por_classe": [
+        185,
+        199
+      ],
+      "passos": 128,
+      "macs_proxy_treino": 11999232,
+      "segundos_treino": 0.03754793399998846,
+      "parametros_registrados": 758,
+      "camadas_vivas_finais": 4,
+      "eventos": [
+        {
+          "passo": 8,
+          "evento": "crescimento",
+          "id": 1,
+          "pai": 0,
+          "entropia": 0.9972632398977253,
+          "gradiente_l2_primeiro_lote": 0.054252182295613446,
+          "primeira_atualizacao_soma_normas_l2": 0.03854013704112834,
+          "primeira_atualizacao_passo_local": 1
+        },
+        {
+          "passo": 16,
+          "evento": "crescimento",
+          "id": 2,
+          "pai": 0,
+          "entropia": 0.996559735306412,
+          "gradiente_l2_primeiro_lote": 0.0002261606668628023,
+          "primeira_atualizacao_soma_normas_l2": 0.027128429662471042,
+          "primeira_atualizacao_passo_local": 1
+        },
+        {
+          "passo": 16,
+          "evento": "crescimento",
+          "id": 3,
+          "pai": 1,
+          "entropia": 0.9997804698465106,
+          "gradiente_l2_primeiro_lote": 0.007959069172882473,
+          "primeira_atualizacao_soma_normas_l2": 0.026789382244390404,
+          "primeira_atualizacao_passo_local": 1
+        }
+      ]
+    },
+    {
+      "braco": "fixa-inicial",
+      "semente": 505,
+      "tarefa": "xor",
+      "divisor": null,
+      "acuracia": 0.9348958333333334,
+      "acuracia_balanceada": 0.934907630957871,
+      "contagem_teste_por_classe": [
+        193,
+        191
+      ],
+      "passos": 315,
+      "macs_proxy_treino": 11975040,
+      "segundos_treino": 0.04547857200000749,
+      "parametros_registrados": 290,
+      "camadas_vivas_finais": 1,
+      "eventos": []
+    },
+    {
+      "braco": "fixa-maxima",
+      "semente": 505,
+      "tarefa": "xor",
+      "divisor": null,
+      "acuracia": 0.8333333333333334,
+      "acuracia_balanceada": 0.8332474296720289,
+      "contagem_teste_por_classe": [
+        193,
+        191
+      ],
+      "passos": 119,
+      "macs_proxy_treino": 11926656,
+      "segundos_treino": 0.025819510999994577,
+      "parametros_registrados": 758,
+      "camadas_vivas_finais": 4,
+      "eventos": []
+    },
+    {
+      "braco": "adaptativa-k1",
+      "semente": 505,
+      "tarefa": "xor",
+      "divisor": 1.0,
+      "acuracia": 0.7630208333333334,
+      "acuracia_balanceada": 0.7631364783115862,
+      "contagem_teste_por_classe": [
+        193,
+        191
+      ],
+      "passos": 128,
+      "macs_proxy_treino": 11999232,
+      "segundos_treino": 0.03464412099999947,
+      "parametros_registrados": 758,
+      "camadas_vivas_finais": 4,
+      "eventos": [
+        {
+          "passo": 8,
+          "evento": "crescimento",
+          "id": 1,
+          "pai": 0,
+          "entropia": 0.9959454891556572,
+          "gradiente_l2_primeiro_lote": 0.033886822073626,
+          "primeira_atualizacao_soma_normas_l2": 0.04094862506434334,
+          "primeira_atualizacao_passo_local": 1
+        },
+        {
+          "passo": 16,
+          "evento": "crescimento",
+          "id": 2,
+          "pai": 0,
+          "entropia": 0.9956267990695289,
+          "gradiente_l2_primeiro_lote": 0.023839129195698586,
+          "primeira_atualizacao_soma_normas_l2": 0.03728432540932112,
+          "primeira_atualizacao_passo_local": 1
+        },
+        {
+          "passo": 16,
+          "evento": "crescimento",
+          "id": 3,
+          "pai": 1,
+          "entropia": 0.997013822028919,
+          "gradiente_l2_primeiro_lote": 0.03131508029409986,
+          "primeira_atualizacao_soma_normas_l2": 0.03393455451269048,
+          "primeira_atualizacao_passo_local": 1
+        }
+      ]
+    },
+    {
+      "braco": "adaptativa-k2",
+      "semente": 505,
+      "tarefa": "xor",
+      "divisor": 2.0,
+      "acuracia": 0.5130208333333334,
+      "acuracia_balanceada": 0.5105797140764452,
+      "contagem_teste_por_classe": [
+        193,
+        191
+      ],
+      "passos": 128,
+      "macs_proxy_treino": 11999232,
+      "segundos_treino": 0.035451522000002456,
+      "parametros_registrados": 758,
+      "camadas_vivas_finais": 4,
+      "eventos": [
+        {
+          "passo": 8,
+          "evento": "crescimento",
+          "id": 1,
+          "pai": 0,
+          "entropia": 0.9959454891556572,
+          "gradiente_l2_primeiro_lote": 0.03527013132630599,
+          "primeira_atualizacao_soma_normas_l2": 0.0409466018612717,
+          "primeira_atualizacao_passo_local": 1
+        },
+        {
+          "passo": 16,
+          "evento": "crescimento",
+          "id": 2,
+          "pai": 0,
+          "entropia": 0.9955968664405216,
+          "gradiente_l2_primeiro_lote": 0.002228901300683471,
+          "primeira_atualizacao_soma_normas_l2": 0.03392818344077034,
+          "primeira_atualizacao_passo_local": 1
+        },
+        {
+          "passo": 16,
+          "evento": "crescimento",
+          "id": 3,
+          "pai": 1,
+          "entropia": 0.9989458198061529,
+          "gradiente_l2_primeiro_lote": 0.008665987264345112,
+          "primeira_atualizacao_soma_normas_l2": 0.03247483058312663,
+          "primeira_atualizacao_passo_local": 1
+        }
+      ]
+    },
+    {
+      "braco": "adaptativa-delta",
+      "semente": 505,
+      "tarefa": "xor",
+      "divisor": 4.66920160910299,
+      "acuracia": 0.5234375,
+      "acuracia_balanceada": 0.5213764479288175,
+      "contagem_teste_por_classe": [
+        193,
+        191
+      ],
+      "passos": 128,
+      "macs_proxy_treino": 11999232,
+      "segundos_treino": 0.035668491000009794,
+      "parametros_registrados": 758,
+      "camadas_vivas_finais": 4,
+      "eventos": [
+        {
+          "passo": 8,
+          "evento": "crescimento",
+          "id": 1,
+          "pai": 0,
+          "entropia": 0.9959454891556572,
+          "gradiente_l2_primeiro_lote": 0.038389681998350515,
+          "primeira_atualizacao_soma_normas_l2": 0.04094681211302874,
+          "primeira_atualizacao_passo_local": 1
+        },
+        {
+          "passo": 16,
+          "evento": "crescimento",
+          "id": 2,
+          "pai": 0,
+          "entropia": 0.9957460149566313,
+          "gradiente_l2_primeiro_lote": 0.00023431499131023193,
+          "primeira_atualizacao_soma_normas_l2": 0.03229773892952236,
+          "primeira_atualizacao_passo_local": 1
+        },
+        {
+          "passo": 16,
+          "evento": "crescimento",
+          "id": 3,
+          "pai": 1,
+          "entropia": 0.9995935959067429,
+          "gradiente_l2_primeiro_lote": 0.0029497417091080523,
+          "primeira_atualizacao_soma_normas_l2": 0.03227695141938361,
+          "primeira_atualizacao_passo_local": 1
+        }
+      ]
+    },
+    {
+      "braco": "adaptativa-k8",
+      "semente": 505,
+      "tarefa": "xor",
+      "divisor": 8.0,
+      "acuracia": 0.5026041666666666,
+      "acuracia_balanceada": 0.5,
+      "contagem_teste_por_classe": [
+        193,
+        191
+      ],
+      "passos": 128,
+      "macs_proxy_treino": 11999232,
+      "segundos_treino": 0.03455735000000004,
+      "parametros_registrados": 758,
+      "camadas_vivas_finais": 4,
+      "eventos": [
+        {
+          "passo": 8,
+          "evento": "crescimento",
+          "id": 1,
+          "pai": 0,
+          "entropia": 0.9959454891556572,
+          "gradiente_l2_primeiro_lote": 0.039630551591434526,
+          "primeira_atualizacao_soma_normas_l2": 0.040944808038210594,
+          "primeira_atualizacao_passo_local": 1
+        },
+        {
+          "passo": 16,
+          "evento": "crescimento",
+          "id": 2,
+          "pai": 0,
+          "entropia": 0.9958325598811695,
+          "gradiente_l2_primeiro_lote": 7.259990081332602e-05,
+          "primeira_atualizacao_soma_normas_l2": 0.030493108246631227,
+          "primeira_atualizacao_passo_local": 1
+        },
+        {
+          "passo": 16,
+          "evento": "crescimento",
+          "id": 3,
+          "pai": 1,
+          "entropia": 0.9997410105575316,
+          "gradiente_l2_primeiro_lote": 0.0016646266291990362,
+          "primeira_atualizacao_soma_normas_l2": 0.025679630428777418,
+          "primeira_atualizacao_passo_local": 1
+        }
+      ]
+    },
+    {
+      "braco": "fixa-inicial",
+      "semente": 101,
+      "tarefa": "linear",
+      "divisor": null,
+      "acuracia": 0.9895833333333334,
+      "acuracia_balanceada": 0.9895830507555001,
+      "contagem_teste_por_classe": [
+        191,
+        193
+      ],
+      "passos": 315,
+      "macs_proxy_treino": 11975040,
+      "segundos_treino": 0.04204239400000631,
+      "parametros_registrados": 290,
+      "camadas_vivas_finais": 1,
+      "eventos": []
+    },
+    {
+      "braco": "fixa-maxima",
+      "semente": 101,
+      "tarefa": "linear",
+      "divisor": null,
+      "acuracia": 0.9583333333333334,
+      "acuracia_balanceada": 0.9583322030220003,
+      "contagem_teste_por_classe": [
+        191,
+        193
+      ],
+      "passos": 119,
+      "macs_proxy_treino": 11926656,
+      "segundos_treino": 0.029071070000000532,
+      "parametros_registrados": 758,
+      "camadas_vivas_finais": 4,
+      "eventos": []
+    },
+    {
+      "braco": "adaptativa-k1",
+      "semente": 101,
+      "tarefa": "linear",
+      "divisor": 1.0,
+      "acuracia": 0.9453125,
+      "acuracia_balanceada": 0.9451346878984348,
+      "contagem_teste_por_classe": [
+        191,
+        193
+      ],
+      "passos": 128,
+      "macs_proxy_treino": 11999232,
+      "segundos_treino": 0.041123523999999634,
+      "parametros_registrados": 758,
+      "camadas_vivas_finais": 4,
+      "eventos": [
+        {
+          "passo": 8,
+          "evento": "crescimento",
+          "id": 1,
+          "pai": 0,
+          "entropia": 0.9962055656698662,
+          "gradiente_l2_primeiro_lote": 0.02241966599076713,
+          "primeira_atualizacao_soma_normas_l2": 0.03514474927539697,
+          "primeira_atualizacao_passo_local": 1
+        },
+        {
+          "passo": 16,
+          "evento": "crescimento",
+          "id": 2,
+          "pai": 0,
+          "entropia": 0.997109539723068,
+          "gradiente_l2_primeiro_lote": 0.003957404478426295,
+          "primeira_atualizacao_soma_normas_l2": 0.029347695511092897,
+          "primeira_atualizacao_passo_local": 1
+        },
+        {
+          "passo": 16,
+          "evento": "crescimento",
+          "id": 3,
+          "pai": 1,
+          "entropia": 0.9975498939057708,
+          "gradiente_l2_primeiro_lote": 0.010145054938758367,
+          "primeira_atualizacao_soma_normas_l2": 0.026727866707523834,
+          "primeira_atualizacao_passo_local": 1
+        }
+      ]
+    },
+    {
+      "braco": "adaptativa-k2",
+      "semente": 101,
+      "tarefa": "linear",
+      "divisor": 2.0,
+      "acuracia": 0.9505208333333334,
+      "acuracia_balanceada": 0.9503160350486938,
+      "contagem_teste_por_classe": [
+        191,
+        193
+      ],
+      "passos": 128,
+      "macs_proxy_treino": 11999232,
+      "segundos_treino": 0.035023414999997726,
+      "parametros_registrados": 758,
+      "camadas_vivas_finais": 4,
+      "eventos": [
+        {
+          "passo": 8,
+          "evento": "crescimento",
+          "id": 1,
+          "pai": 0,
+          "entropia": 0.9962055656698662,
+          "gradiente_l2_primeiro_lote": 0.021623695837323206,
+          "primeira_atualizacao_soma_normas_l2": 0.03514597225086409,
+          "primeira_atualizacao_passo_local": 1
+        },
+        {
+          "passo": 16,
+          "evento": "crescimento",
+          "id": 2,
+          "pai": 0,
+          "entropia": 0.9970999342102022,
+          "gradiente_l2_primeiro_lote": 0.00038683776431408957,
+          "primeira_atualizacao_soma_normas_l2": 0.02921032775789975,
+          "primeira_atualizacao_passo_local": 1
+        },
+        {
+          "passo": 16,
+          "evento": "crescimento",
+          "id": 3,
+          "pai": 1,
+          "entropia": 0.9993890609350293,
+          "gradiente_l2_primeiro_lote": 0.003363792433864494,
+          "primeira_atualizacao_soma_normas_l2": 0.02534261754210551,
+          "primeira_atualizacao_passo_local": 1
+        }
+      ]
+    },
+    {
+      "braco": "adaptativa-delta",
+      "semente": 101,
+      "tarefa": "linear",
+      "divisor": 4.66920160910299,
+      "acuracia": 0.9348958333333334,
+      "acuracia_balanceada": 0.9346092287659713,
+      "contagem_teste_por_classe": [
+        191,
+        193
+      ],
+      "passos": 128,
+      "macs_proxy_treino": 11999232,
+      "segundos_treino": 0.03555936600000109,
+      "parametros_registrados": 758,
+      "camadas_vivas_finais": 4,
+      "eventos": [
+        {
+          "passo": 8,
+          "evento": "crescimento",
+          "id": 1,
+          "pai": 0,
+          "entropia": 0.9962055656698662,
+          "gradiente_l2_primeiro_lote": 0.021339042011721713,
+          "primeira_atualizacao_soma_normas_l2": 0.03514634050133105,
+          "primeira_atualizacao_passo_local": 1
+        },
+        {
+          "passo": 16,
+          "evento": "crescimento",
+          "id": 2,
+          "pai": 0,
+          "entropia": 0.9971029037827077,
+          "gradiente_l2_primeiro_lote": 4.657702118804834e-05,
+          "primeira_atualizacao_soma_normas_l2": 0.028071382317865635,
+          "primeira_atualizacao_passo_local": 1
+        },
+        {
+          "passo": 16,
+          "evento": "crescimento",
+          "id": 3,
+          "pai": 1,
+          "entropia": 0.9998726703090606,
+          "gradiente_l2_primeiro_lote": 0.0012406094779168109,
+          "primeira_atualizacao_soma_normas_l2": 0.02532223625697577,
+          "primeira_atualizacao_passo_local": 1
+        }
+      ]
+    },
+    {
+      "braco": "adaptativa-k8",
+      "semente": 101,
+      "tarefa": "linear",
+      "divisor": 8.0,
+      "acuracia": 0.9479166666666666,
+      "acuracia_balanceada": 0.9476982340015734,
+      "contagem_teste_por_classe": [
+        191,
+        193
+      ],
+      "passos": 128,
+      "macs_proxy_treino": 11999232,
+      "segundos_treino": 0.04148447999999405,
+      "parametros_registrados": 758,
+      "camadas_vivas_finais": 4,
+      "eventos": [
+        {
+          "passo": 8,
+          "evento": "crescimento",
+          "id": 1,
+          "pai": 0,
+          "entropia": 0.9962055656698662,
+          "gradiente_l2_primeiro_lote": 0.021277048076512324,
+          "primeira_atualizacao_soma_normas_l2": 0.03514624788759485,
+          "primeira_atualizacao_passo_local": 1
+        },
+        {
+          "passo": 16,
+          "evento": "crescimento",
+          "id": 2,
+          "pai": 0,
+          "entropia": 0.997107318715885,
+          "gradiente_l2_primeiro_lote": 2.203366376268254e-05,
+          "primeira_atualizacao_soma_normas_l2": 0.027477699860344477,
+          "primeira_atualizacao_passo_local": 1
+        },
+        {
+          "passo": 16,
+          "evento": "crescimento",
+          "id": 3,
+          "pai": 1,
+          "entropia": 0.999945427837933,
+          "gradiente_l2_primeiro_lote": 0.000709164513435149,
+          "primeira_atualizacao_soma_normas_l2": 0.024967984084107754,
+          "primeira_atualizacao_passo_local": 1
+        }
+      ]
+    },
+    {
+      "braco": "fixa-inicial",
+      "semente": 202,
+      "tarefa": "linear",
+      "divisor": null,
+      "acuracia": 0.9921875,
+      "acuracia_balanceada": 0.9922383847155883,
+      "contagem_teste_por_classe": [
+        196,
+        188
+      ],
+      "passos": 315,
+      "macs_proxy_treino": 11975040,
+      "segundos_treino": 0.03915522500000179,
+      "parametros_registrados": 290,
+      "camadas_vivas_finais": 1,
+      "eventos": []
+    },
+    {
+      "braco": "fixa-maxima",
+      "semente": 202,
+      "tarefa": "linear",
+      "divisor": null,
+      "acuracia": 0.96875,
+      "acuracia_balanceada": 0.9684107685627443,
+      "contagem_teste_por_classe": [
+        196,
+        188
+      ],
+      "passos": 119,
+      "macs_proxy_treino": 11926656,
+      "segundos_treino": 0.025424602999990498,
+      "parametros_registrados": 758,
+      "camadas_vivas_finais": 4,
+      "eventos": []
+    },
+    {
+      "braco": "adaptativa-k1",
+      "semente": 202,
+      "tarefa": "linear",
+      "divisor": 1.0,
+      "acuracia": 0.96875,
+      "acuracia_balanceada": 0.9693877551020409,
+      "contagem_teste_por_classe": [
+        196,
+        188
+      ],
+      "passos": 128,
+      "macs_proxy_treino": 11999232,
+      "segundos_treino": 0.03398516500000426,
+      "parametros_registrados": 758,
+      "camadas_vivas_finais": 4,
+      "eventos": [
+        {
+          "passo": 8,
+          "evento": "crescimento",
+          "id": 1,
+          "pai": 0,
+          "entropia": 0.99774407584181,
+          "gradiente_l2_primeiro_lote": 0.08519440261071258,
+          "primeira_atualizacao_soma_normas_l2": 0.046140895075624466,
+          "primeira_atualizacao_passo_local": 1
+        },
+        {
+          "passo": 16,
+          "evento": "crescimento",
+          "id": 2,
+          "pai": 0,
+          "entropia": 0.9966693527265552,
+          "gradiente_l2_primeiro_lote": 0.02134858695564658,
+          "primeira_atualizacao_soma_normas_l2": 0.044146706954024416,
+          "primeira_atualizacao_passo_local": 1
+        },
+        {
+          "passo": 16,
+          "evento": "crescimento",
+          "id": 3,
+          "pai": 1,
+          "entropia": 0.9987450687170343,
+          "gradiente_l2_primeiro_lote": 0.010712745827891779,
+          "primeira_atualizacao_soma_normas_l2": 0.04264515448502182,
+          "primeira_atualizacao_passo_local": 1
+        }
+      ]
+    },
+    {
+      "braco": "adaptativa-k2",
+      "semente": 202,
+      "tarefa": "linear",
+      "divisor": 2.0,
+      "acuracia": 0.984375,
+      "acuracia_balanceada": 0.9845853234910986,
+      "contagem_teste_por_classe": [
+        196,
+        188
+      ],
+      "passos": 128,
+      "macs_proxy_treino": 11999232,
+      "segundos_treino": 0.03233293499999945,
+      "parametros_registrados": 758,
+      "camadas_vivas_finais": 4,
+      "eventos": [
+        {
+          "passo": 8,
+          "evento": "crescimento",
+          "id": 1,
+          "pai": 0,
+          "entropia": 0.99774407584181,
+          "gradiente_l2_primeiro_lote": 0.09188953786596524,
+          "primeira_atualizacao_soma_normas_l2": 0.04614070232595642,
+          "primeira_atualizacao_passo_local": 1
+        },
+        {
+          "passo": 16,
+          "evento": "crescimento",
+          "id": 2,
+          "pai": 0,
+          "entropia": 0.9966053885431596,
+          "gradiente_l2_primeiro_lote": 0.005275616814940323,
+          "primeira_atualizacao_soma_normas_l2": 0.0419008085482871,
+          "primeira_atualizacao_passo_local": 1
+        },
+        {
+          "passo": 16,
+          "evento": "crescimento",
+          "id": 3,
+          "pai": 1,
+          "entropia": 0.9996786150615996,
+          "gradiente_l2_primeiro_lote": 0.010632745202541568,
+          "primeira_atualizacao_soma_normas_l2": 0.039420701983438604,
+          "primeira_atualizacao_passo_local": 1
+        }
+      ]
+    },
+    {
+      "braco": "adaptativa-delta",
+      "semente": 202,
+      "tarefa": "linear",
+      "divisor": 4.66920160910299,
+      "acuracia": 0.9791666666666666,
+      "acuracia_balanceada": 0.9790490664350847,
+      "contagem_teste_por_classe": [
+        196,
+        188
+      ],
+      "passos": 128,
+      "macs_proxy_treino": 11999232,
+      "segundos_treino": 0.04248186399999554,
+      "parametros_registrados": 758,
+      "camadas_vivas_finais": 4,
+      "eventos": [
+        {
+          "passo": 8,
+          "evento": "crescimento",
+          "id": 1,
+          "pai": 0,
+          "entropia": 0.99774407584181,
+          "gradiente_l2_primeiro_lote": 0.0958216325590377,
+          "primeira_atualizacao_soma_normas_l2": 0.046140822723740746,
+          "primeira_atualizacao_passo_local": 1
+        },
+        {
+          "passo": 16,
+          "evento": "crescimento",
+          "id": 2,
+          "pai": 0,
+          "entropia": 0.9966998704399554,
+          "gradiente_l2_primeiro_lote": 0.0010096935095379326,
+          "primeira_atualizacao_soma_normas_l2": 0.03853047511866299,
+          "primeira_atualizacao_passo_local": 1
+        },
+        {
+          "passo": 16,
+          "evento": "crescimento",
+          "id": 3,
+          "pai": 1,
+          "entropia": 0.9998524677558166,
+          "gradiente_l2_primeiro_lote": 0.005316126605196878,
+          "primeira_atualizacao_soma_normas_l2": 0.037878638801050406,
+          "primeira_atualizacao_passo_local": 1
+        }
+      ]
+    },
+    {
+      "braco": "adaptativa-k8",
+      "semente": 202,
+      "tarefa": "linear",
+      "divisor": 8.0,
+      "acuracia": 0.9765625,
+      "acuracia_balanceada": 0.9764980460269215,
+      "contagem_teste_por_classe": [
+        196,
+        188
+      ],
+      "passos": 128,
+      "macs_proxy_treino": 11999232,
+      "segundos_treino": 0.060276208999994196,
+      "parametros_registrados": 758,
+      "camadas_vivas_finais": 4,
+      "eventos": [
+        {
+          "passo": 8,
+          "evento": "crescimento",
+          "id": 1,
+          "pai": 0,
+          "entropia": 0.99774407584181,
+          "gradiente_l2_primeiro_lote": 0.09706132690574551,
+          "primeira_atualizacao_soma_normas_l2": 0.04614081196330914,
+          "primeira_atualizacao_passo_local": 1
+        },
+        {
+          "passo": 16,
+          "evento": "crescimento",
+          "id": 2,
+          "pai": 0,
+          "entropia": 0.9968083184626105,
+          "gradiente_l2_primeiro_lote": 0.00045137340017160313,
+          "primeira_atualizacao_soma_normas_l2": 0.03654236680351049,
+          "primeira_atualizacao_passo_local": 1
+        },
+        {
+          "passo": 16,
+          "evento": "crescimento",
+          "id": 3,
+          "pai": 1,
+          "entropia": 0.999880020951396,
+          "gradiente_l2_primeiro_lote": 0.0031706673470280216,
+          "primeira_atualizacao_soma_normas_l2": 0.0362918853845884,
+          "primeira_atualizacao_passo_local": 1
+        }
+      ]
+    },
+    {
+      "braco": "fixa-inicial",
+      "semente": 303,
+      "tarefa": "linear",
+      "divisor": null,
+      "acuracia": 0.9817708333333334,
+      "acuracia_balanceada": 0.9818642958437875,
+      "contagem_teste_por_classe": [
+        178,
+        206
+      ],
+      "passos": 315,
+      "macs_proxy_treino": 11975040,
+      "segundos_treino": 0.041220219999999586,
+      "parametros_registrados": 290,
+      "camadas_vivas_finais": 1,
+      "eventos": []
+    },
+    {
+      "braco": "fixa-maxima",
+      "semente": 303,
+      "tarefa": "linear",
+      "divisor": null,
+      "acuracia": 0.9791666666666666,
+      "acuracia_balanceada": 0.9798189156757936,
+      "contagem_teste_por_classe": [
+        178,
+        206
+      ],
+      "passos": 119,
+      "macs_proxy_treino": 11926656,
+      "segundos_treino": 0.030132416000000717,
+      "parametros_registrados": 758,
+      "camadas_vivas_finais": 4,
+      "eventos": []
+    },
+    {
+      "braco": "adaptativa-k1",
+      "semente": 303,
+      "tarefa": "linear",
+      "divisor": 1.0,
+      "acuracia": 0.9739583333333334,
+      "acuracia_balanceada": 0.9745827424457292,
+      "contagem_teste_por_classe": [
+        178,
+        206
+      ],
+      "passos": 128,
+      "macs_proxy_treino": 11999232,
+      "segundos_treino": 0.038349777000007634,
+      "parametros_registrados": 758,
+      "camadas_vivas_finais": 4,
+      "eventos": [
+        {
+          "passo": 8,
+          "evento": "crescimento",
+          "id": 1,
+          "pai": 0,
+          "entropia": 0.9982632762852536,
+          "gradiente_l2_primeiro_lote": 0.055025697604219145,
+          "primeira_atualizacao_soma_normas_l2": 0.0391477459149228,
+          "primeira_atualizacao_passo_local": 1
+        },
+        {
+          "passo": 16,
+          "evento": "crescimento",
+          "id": 2,
+          "pai": 0,
+          "entropia": 0.9981281424697667,
+          "gradiente_l2_primeiro_lote": 0.01076649608762966,
+          "primeira_atualizacao_soma_normas_l2": 0.03445030874944369,
+          "primeira_atualizacao_passo_local": 1
+        },
+        {
+          "passo": 16,
+          "evento": "crescimento",
+          "id": 3,
+          "pai": 1,
+          "entropia": 0.9977133226988111,
+          "gradiente_l2_primeiro_lote": 0.020485798072100405,
+          "primeira_atualizacao_soma_normas_l2": 0.03392488860386872,
+          "primeira_atualizacao_passo_local": 1
+        }
+      ]
+    },
+    {
+      "braco": "adaptativa-k2",
+      "semente": 303,
+      "tarefa": "linear",
+      "divisor": 2.0,
+      "acuracia": 0.9661458333333334,
+      "acuracia_balanceada": 0.967301189047671,
+      "contagem_teste_por_classe": [
+        178,
+        206
+      ],
+      "passos": 128,
+      "macs_proxy_treino": 11999232,
+      "segundos_treino": 0.04132448800000077,
+      "parametros_registrados": 758,
+      "camadas_vivas_finais": 4,
+      "eventos": [
+        {
+          "passo": 8,
+          "evento": "crescimento",
+          "id": 1,
+          "pai": 0,
+          "entropia": 0.9982632762852536,
+          "gradiente_l2_primeiro_lote": 0.05671139456506758,
+          "primeira_atualizacao_soma_normas_l2": 0.03914775704644534,
+          "primeira_atualizacao_passo_local": 1
+        },
+        {
+          "passo": 16,
+          "evento": "crescimento",
+          "id": 2,
+          "pai": 0,
+          "entropia": 0.9980638663030353,
+          "gradiente_l2_primeiro_lote": 0.0026815340863483523,
+          "primeira_atualizacao_soma_normas_l2": 0.03426465447419681,
+          "primeira_atualizacao_passo_local": 1
+        },
+        {
+          "passo": 16,
+          "evento": "crescimento",
+          "id": 3,
+          "pai": 1,
+          "entropia": 0.9993113674212942,
+          "gradiente_l2_primeiro_lote": 0.01604944968221253,
+          "primeira_atualizacao_soma_normas_l2": 0.03174462805895005,
+          "primeira_atualizacao_passo_local": 1
+        }
+      ]
+    },
+    {
+      "braco": "adaptativa-delta",
+      "semente": 303,
+      "tarefa": "linear",
+      "divisor": 4.66920160910299,
+      "acuracia": 0.9661458333333334,
+      "acuracia_balanceada": 0.96653758045162,
+      "contagem_teste_por_classe": [
+        178,
+        206
+      ],
+      "passos": 128,
+      "macs_proxy_treino": 11999232,
+      "segundos_treino": 0.06569047899999703,
+      "parametros_registrados": 758,
+      "camadas_vivas_finais": 4,
+      "eventos": [
+        {
+          "passo": 8,
+          "evento": "crescimento",
+          "id": 1,
+          "pai": 0,
+          "entropia": 0.9982632762852536,
+          "gradiente_l2_primeiro_lote": 0.05788047351043367,
+          "primeira_atualizacao_soma_normas_l2": 0.03914771463573543,
+          "primeira_atualizacao_passo_local": 1
+        },
+        {
+          "passo": 16,
+          "evento": "crescimento",
+          "id": 2,
+          "pai": 0,
+          "entropia": 0.9979967494740802,
+          "gradiente_l2_primeiro_lote": 0.0004986090966244891,
+          "primeira_atualizacao_soma_normas_l2": 0.030733245008341965,
+          "primeira_atualizacao_passo_local": 1
+        },
+        {
+          "passo": 16,
+          "evento": "crescimento",
+          "id": 3,
+          "pai": 1,
+          "entropia": 0.9997635439405054,
+          "gradiente_l2_primeiro_lote": 0.00699221085022995,
+          "primeira_atualizacao_soma_normas_l2": 0.028127022776170463,
+          "primeira_atualizacao_passo_local": 1
+        }
+      ]
+    },
+    {
+      "braco": "adaptativa-k8",
+      "semente": 303,
+      "tarefa": "linear",
+      "divisor": 8.0,
+      "acuracia": 0.96875,
+      "acuracia_balanceada": 0.9689647649176394,
+      "contagem_teste_por_classe": [
+        178,
+        206
+      ],
+      "passos": 128,
+      "macs_proxy_treino": 11999232,
+      "segundos_treino": 0.045574626999993484,
+      "parametros_registrados": 758,
+      "camadas_vivas_finais": 4,
+      "eventos": [
+        {
+          "passo": 8,
+          "evento": "crescimento",
+          "id": 1,
+          "pai": 0,
+          "entropia": 0.9982632762852536,
+          "gradiente_l2_primeiro_lote": 0.058273360908582504,
+          "primeira_atualizacao_soma_normas_l2": 0.039147742246910505,
+          "primeira_atualizacao_passo_local": 1
+        },
+        {
+          "passo": 16,
+          "evento": "crescimento",
+          "id": 2,
+          "pai": 0,
+          "entropia": 0.9979857644640096,
+          "gradiente_l2_primeiro_lote": 0.00023784736086558176,
+          "primeira_atualizacao_soma_normas_l2": 0.032116318991349466,
+          "primeira_atualizacao_passo_local": 1
+        },
+        {
+          "passo": 16,
+          "evento": "crescimento",
+          "id": 3,
+          "pai": 1,
+          "entropia": 0.9998509870316886,
+          "gradiente_l2_primeiro_lote": 0.004667925201335398,
+          "primeira_atualizacao_soma_normas_l2": 0.03247900113513026,
+          "primeira_atualizacao_passo_local": 1
+        }
+      ]
+    },
+    {
+      "braco": "fixa-inicial",
+      "semente": 404,
+      "tarefa": "linear",
+      "divisor": null,
+      "acuracia": 0.9947916666666666,
+      "acuracia_balanceada": 0.9947089947089947,
+      "contagem_teste_por_classe": [
+        195,
+        189
+      ],
+      "passos": 315,
+      "macs_proxy_treino": 11975040,
+      "segundos_treino": 0.041286323999997876,
+      "parametros_registrados": 290,
+      "camadas_vivas_finais": 1,
+      "eventos": []
+    },
+    {
+      "braco": "fixa-maxima",
+      "semente": 404,
+      "tarefa": "linear",
+      "divisor": null,
+      "acuracia": 0.9765625,
+      "acuracia_balanceada": 0.976923076923077,
+      "contagem_teste_por_classe": [
+        195,
+        189
+      ],
+      "passos": 119,
+      "macs_proxy_treino": 11926656,
+      "segundos_treino": 0.031947050999988846,
+      "parametros_registrados": 758,
+      "camadas_vivas_finais": 4,
+      "eventos": []
+    },
+    {
+      "braco": "adaptativa-k1",
+      "semente": 404,
+      "tarefa": "linear",
+      "divisor": 1.0,
+      "acuracia": 0.9713541666666666,
+      "acuracia_balanceada": 0.9713064713064713,
+      "contagem_teste_por_classe": [
+        195,
+        189
+      ],
+      "passos": 128,
+      "macs_proxy_treino": 11999232,
+      "segundos_treino": 0.03919357899999909,
+      "parametros_registrados": 758,
+      "camadas_vivas_finais": 4,
+      "eventos": [
+        {
+          "passo": 8,
+          "evento": "crescimento",
+          "id": 1,
+          "pai": 0,
+          "entropia": 0.997517252150803,
+          "gradiente_l2_primeiro_lote": 0.07731221639954691,
+          "primeira_atualizacao_soma_normas_l2": 0.04109019852716481,
+          "primeira_atualizacao_passo_local": 1
+        },
+        {
+          "passo": 16,
+          "evento": "crescimento",
+          "id": 2,
+          "pai": 0,
+          "entropia": 0.9972639630903259,
+          "gradiente_l2_primeiro_lote": 0.009598804147541247,
+          "primeira_atualizacao_soma_normas_l2": 0.03174641581581344,
+          "primeira_atualizacao_passo_local": 1
+        },
+        {
+          "passo": 16,
+          "evento": "crescimento",
+          "id": 3,
+          "pai": 1,
+          "entropia": 0.9961810854173593,
+          "gradiente_l2_primeiro_lote": 0.02132205023133273,
+          "primeira_atualizacao_soma_normas_l2": 0.02893708417297467,
+          "primeira_atualizacao_passo_local": 1
+        }
+      ]
+    },
+    {
+      "braco": "adaptativa-k2",
+      "semente": 404,
+      "tarefa": "linear",
+      "divisor": 2.0,
+      "acuracia": 0.9557291666666666,
+      "acuracia_balanceada": 0.9555962555962556,
+      "contagem_teste_por_classe": [
+        195,
+        189
+      ],
+      "passos": 128,
+      "macs_proxy_treino": 11999232,
+      "segundos_treino": 0.04762691200001257,
+      "parametros_registrados": 758,
+      "camadas_vivas_finais": 4,
+      "eventos": [
+        {
+          "passo": 8,
+          "evento": "crescimento",
+          "id": 1,
+          "pai": 0,
+          "entropia": 0.997517252150803,
+          "gradiente_l2_primeiro_lote": 0.08280073803458156,
+          "primeira_atualizacao_soma_normas_l2": 0.04108943128484256,
+          "primeira_atualizacao_passo_local": 1
+        },
+        {
+          "passo": 16,
+          "evento": "crescimento",
+          "id": 2,
+          "pai": 0,
+          "entropia": 0.997272911120446,
+          "gradiente_l2_primeiro_lote": 0.0020268676768803663,
+          "primeira_atualizacao_soma_normas_l2": 0.03158201154912837,
+          "primeira_atualizacao_passo_local": 1
+        },
+        {
+          "passo": 16,
+          "evento": "crescimento",
+          "id": 3,
+          "pai": 1,
+          "entropia": 0.9987789400478483,
+          "gradiente_l2_primeiro_lote": 0.014772113372233482,
+          "primeira_atualizacao_soma_normas_l2": 0.026790534409644993,
+          "primeira_atualizacao_passo_local": 1
+        }
+      ]
+    },
+    {
+      "braco": "adaptativa-delta",
+      "semente": 404,
+      "tarefa": "linear",
+      "divisor": 4.66920160910299,
+      "acuracia": 0.9505208333333334,
+      "acuracia_balanceada": 0.9503052503052503,
+      "contagem_teste_por_classe": [
+        195,
+        189
+      ],
+      "passos": 128,
+      "macs_proxy_treino": 11999232,
+      "segundos_treino": 0.03685215099999084,
+      "parametros_registrados": 758,
+      "camadas_vivas_finais": 4,
+      "eventos": [
+        {
+          "passo": 8,
+          "evento": "crescimento",
+          "id": 1,
+          "pai": 0,
+          "entropia": 0.997517252150803,
+          "gradiente_l2_primeiro_lote": 0.08596110748477255,
+          "primeira_atualizacao_soma_normas_l2": 0.04108947491541996,
+          "primeira_atualizacao_passo_local": 1
+        },
+        {
+          "passo": 16,
+          "evento": "crescimento",
+          "id": 2,
+          "pai": 0,
+          "entropia": 0.9972498305787533,
+          "gradiente_l2_primeiro_lote": 0.000353367131142291,
+          "primeira_atualizacao_soma_normas_l2": 0.028849535320411936,
+          "primeira_atualizacao_passo_local": 1
+        },
+        {
+          "passo": 16,
+          "evento": "crescimento",
+          "id": 3,
+          "pai": 1,
+          "entropia": 0.9996038953147072,
+          "gradiente_l2_primeiro_lote": 0.006687550695035652,
+          "primeira_atualizacao_soma_normas_l2": 0.026790293294720637,
+          "primeira_atualizacao_passo_local": 1
+        }
+      ]
+    },
+    {
+      "braco": "adaptativa-k8",
+      "semente": 404,
+      "tarefa": "linear",
+      "divisor": 8.0,
+      "acuracia": 0.9557291666666666,
+      "acuracia_balanceada": 0.9555148555148555,
+      "contagem_teste_por_classe": [
+        195,
+        189
+      ],
+      "passos": 128,
+      "macs_proxy_treino": 11999232,
+      "segundos_treino": 0.03457442599999183,
+      "parametros_registrados": 758,
+      "camadas_vivas_finais": 4,
+      "eventos": [
+        {
+          "passo": 8,
+          "evento": "crescimento",
+          "id": 1,
+          "pai": 0,
+          "entropia": 0.997517252150803,
+          "gradiente_l2_primeiro_lote": 0.08694864579599383,
+          "primeira_atualizacao_soma_normas_l2": 0.041089788179980755,
+          "primeira_atualizacao_passo_local": 1
+        },
+        {
+          "passo": 16,
+          "evento": "crescimento",
+          "id": 2,
+          "pai": 0,
+          "entropia": 0.9972477347063651,
+          "gradiente_l2_primeiro_lote": 0.00013625405674180097,
+          "primeira_atualizacao_soma_normas_l2": 0.028644530443999505,
+          "primeira_atualizacao_passo_local": 1
+        },
+        {
+          "passo": 16,
+          "evento": "crescimento",
+          "id": 3,
+          "pai": 1,
+          "entropia": 0.9997774251219045,
+          "gradiente_l2_primeiro_lote": 0.003682493382104374,
+          "primeira_atualizacao_soma_normas_l2": 0.024455648971989572,
+          "primeira_atualizacao_passo_local": 1
+        }
+      ]
+    },
+    {
+      "braco": "fixa-inicial",
+      "semente": 505,
+      "tarefa": "linear",
+      "divisor": null,
+      "acuracia": 0.9921875,
+      "acuracia_balanceada": 0.9922383847155883,
+      "contagem_teste_por_classe": [
+        196,
+        188
+      ],
+      "passos": 315,
+      "macs_proxy_treino": 11975040,
+      "segundos_treino": 0.04309875199999169,
+      "parametros_registrados": 290,
+      "camadas_vivas_finais": 1,
+      "eventos": []
+    },
+    {
+      "braco": "fixa-maxima",
+      "semente": 505,
+      "tarefa": "linear",
+      "divisor": null,
+      "acuracia": 0.9739583333333334,
+      "acuracia_balanceada": 0.9741641337386018,
+      "contagem_teste_por_classe": [
+        196,
+        188
+      ],
+      "passos": 119,
+      "macs_proxy_treino": 11926656,
+      "segundos_treino": 0.026406729000001405,
+      "parametros_registrados": 758,
+      "camadas_vivas_finais": 4,
+      "eventos": []
+    },
+    {
+      "braco": "adaptativa-k1",
+      "semente": 505,
+      "tarefa": "linear",
+      "divisor": 1.0,
+      "acuracia": 0.9609375,
+      "acuracia_balanceada": 0.9604320451584889,
+      "contagem_teste_por_classe": [
+        196,
+        188
+      ],
+      "passos": 128,
+      "macs_proxy_treino": 11999232,
+      "segundos_treino": 0.036148206999996546,
+      "parametros_registrados": 758,
+      "camadas_vivas_finais": 4,
+      "eventos": [
+        {
+          "passo": 8,
+          "evento": "crescimento",
+          "id": 1,
+          "pai": 0,
+          "entropia": 0.9953646433652897,
+          "gradiente_l2_primeiro_lote": 0.03221718830974947,
+          "primeira_atualizacao_soma_normas_l2": 0.04076733265395636,
+          "primeira_atualizacao_passo_local": 1
+        },
+        {
+          "passo": 16,
+          "evento": "crescimento",
+          "id": 2,
+          "pai": 0,
+          "entropia": 0.9954228950987106,
+          "gradiente_l2_primeiro_lote": 0.007270314394386154,
+          "primeira_atualizacao_soma_normas_l2": 0.037288565933987536,
+          "primeira_atualizacao_passo_local": 1
+        },
+        {
+          "passo": 16,
+          "evento": "crescimento",
+          "id": 3,
+          "pai": 1,
+          "entropia": 0.9972956425991024,
+          "gradiente_l2_primeiro_lote": 0.01104008247507498,
+          "primeira_atualizacao_soma_normas_l2": 0.03599514404464439,
+          "primeira_atualizacao_passo_local": 1
+        }
+      ]
+    },
+    {
+      "braco": "adaptativa-k2",
+      "semente": 505,
+      "tarefa": "linear",
+      "divisor": 2.0,
+      "acuracia": 0.9583333333333334,
+      "acuracia_balanceada": 0.9576639166304819,
+      "contagem_teste_por_classe": [
+        196,
+        188
+      ],
+      "passos": 128,
+      "macs_proxy_treino": 11999232,
+      "segundos_treino": 0.03490207199999418,
+      "parametros_registrados": 758,
+      "camadas_vivas_finais": 4,
+      "eventos": [
+        {
+          "passo": 8,
+          "evento": "crescimento",
+          "id": 1,
+          "pai": 0,
+          "entropia": 0.9953646433652897,
+          "gradiente_l2_primeiro_lote": 0.02925530641915272,
+          "primeira_atualizacao_soma_normas_l2": 0.04079249806393016,
+          "primeira_atualizacao_passo_local": 1
+        },
+        {
+          "passo": 16,
+          "evento": "crescimento",
+          "id": 2,
+          "pai": 0,
+          "entropia": 0.9953347880819454,
+          "gradiente_l2_primeiro_lote": 0.0015628963498507324,
+          "primeira_atualizacao_soma_normas_l2": 0.03568107623635036,
+          "primeira_atualizacao_passo_local": 1
+        },
+        {
+          "passo": 16,
+          "evento": "crescimento",
+          "id": 3,
+          "pai": 1,
+          "entropia": 0.9991059325688173,
+          "gradiente_l2_primeiro_lote": 0.010711120734878406,
+          "primeira_atualizacao_soma_normas_l2": 0.033938929784111144,
+          "primeira_atualizacao_passo_local": 1
+        }
+      ]
+    },
+    {
+      "braco": "adaptativa-delta",
+      "semente": 505,
+      "tarefa": "linear",
+      "divisor": 4.66920160910299,
+      "acuracia": 0.9583333333333334,
+      "acuracia_balanceada": 0.9576639166304819,
+      "contagem_teste_por_classe": [
+        196,
+        188
+      ],
+      "passos": 128,
+      "macs_proxy_treino": 11999232,
+      "segundos_treino": 0.044808219000003646,
+      "parametros_registrados": 758,
+      "camadas_vivas_finais": 4,
+      "eventos": [
+        {
+          "passo": 8,
+          "evento": "crescimento",
+          "id": 1,
+          "pai": 0,
+          "entropia": 0.9953646433652897,
+          "gradiente_l2_primeiro_lote": 0.028927875750122272,
+          "primeira_atualizacao_soma_normas_l2": 0.040796164752419775,
+          "primeira_atualizacao_passo_local": 1
+        },
+        {
+          "passo": 16,
+          "evento": "crescimento",
+          "id": 2,
+          "pai": 0,
+          "entropia": 0.9953029063603975,
+          "gradiente_l2_primeiro_lote": 0.00031305944887603804,
+          "primeira_atualizacao_soma_normas_l2": 0.035691759023555446,
+          "primeira_atualizacao_passo_local": 1
+        },
+        {
+          "passo": 16,
+          "evento": "crescimento",
+          "id": 3,
+          "pai": 1,
+          "entropia": 0.9996747072773882,
+          "gradiente_l2_primeiro_lote": 0.00564242499032928,
+          "primeira_atualizacao_soma_normas_l2": 0.03393541250046494,
+          "primeira_atualizacao_passo_local": 1
+        }
+      ]
+    },
+    {
+      "braco": "adaptativa-k8",
+      "semente": 505,
+      "tarefa": "linear",
+      "divisor": 8.0,
+      "acuracia": 0.953125,
+      "acuracia_balanceada": 0.9523447676943118,
+      "contagem_teste_por_classe": [
+        196,
+        188
+      ],
+      "passos": 128,
+      "macs_proxy_treino": 11999232,
+      "segundos_treino": 0.03805705399999226,
+      "parametros_registrados": 758,
+      "camadas_vivas_finais": 4,
+      "eventos": [
+        {
+          "passo": 8,
+          "evento": "crescimento",
+          "id": 1,
+          "pai": 0,
+          "entropia": 0.9953646433652897,
+          "gradiente_l2_primeiro_lote": 0.029038449421033997,
+          "primeira_atualizacao_soma_normas_l2": 0.040797930994290334,
+          "primeira_atualizacao_passo_local": 1
+        },
+        {
+          "passo": 16,
+          "evento": "crescimento",
+          "id": 2,
+          "pai": 0,
+          "entropia": 0.9953285454096076,
+          "gradiente_l2_primeiro_lote": 0.00012676060068752477,
+          "primeira_atualizacao_soma_normas_l2": 0.0358909239930407,
+          "primeira_atualizacao_passo_local": 1
+        },
+        {
+          "passo": 16,
+          "evento": "crescimento",
+          "id": 3,
+          "pai": 1,
+          "entropia": 0.9997980978664686,
+          "gradiente_l2_primeiro_lote": 0.0034269263351331563,
+          "primeira_atualizacao_soma_normas_l2": 0.029380258520224863,
+          "primeira_atualizacao_passo_local": 1
+        }
+      ]
+    }
+  ]
+}

@@ -2,7 +2,7 @@ name: FeigenbaumIA CI
 
 on:
   push:
-    branches: [main]
+    branches: [main, poe/feigenbaum-bancada-controlada]
   pull_request:
     branches: [main]
 
@@ -33,13 +33,11 @@ jobs:
       - name: Run tests
         run: pytest tests/ -v
 
+      - name: Test controlled NumPy pilot
+        run: python -m unittest discover -s experiments/feigenbaum_piloto -p 'test_*.py' -v
+
       - name: Validate Phase 1
         run: PYTHONPATH=. python experiments/phase1_demo.py
 
       - name: Smoke test Phase 2
-        run: |
-          PYTHONPATH=. python -c "
-from experiments.phase2_demo import run
-run(epochs=2)
-print('Phase 2 smoke test OK')
-"
+        run: PYTHONPATH=. python -c "from experiments.phase2_demo import run; run(epochs=2)"

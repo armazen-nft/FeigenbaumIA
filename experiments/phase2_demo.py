@@ -26,6 +26,7 @@ import matplotlib
 matplotlib.use("Agg")
 import matplotlib.pyplot as plt
 from src.feigenbaum_mlp import FeigenbaumMLP
+from src.constants import SPAWN_THRESHOLD, PRUNE_THRESHOLD
 from src.poe_interface import PoEInterface
 
 SEP = "═" * 64
@@ -129,9 +130,14 @@ def plot_evolution(history_f, history_s, epochs):
     print(f"\n  Figura salva: {out}")
 
 
-def run(epochs=30):
-    train_ds, val_ds = synthetic_dataset()
-    train_loader = DataLoader(train_ds, batch_size=64, shuffle=True)
+def run(epochs=30, seed=42):
+    train_ds, val_ds = synthetic_dataset(seed=seed)
+    train_loader_f = DataLoader(
+        train_ds, batch_size=64, shuffle=True, generator=torch.Generator().manual_seed(seed)
+    )
+    train_loader_s = DataLoader(
+        train_ds, batch_size=64, shuffle=True, generator=torch.Generator().manual_seed(seed)
+    )
     val_loader = DataLoader(val_ds, batch_size=64)
     criterion = nn.CrossEntropyLoss()
     poe = PoEInterface()
@@ -140,6 +146,7 @@ def run(epochs=30):
     history_s = {"acc": []}
 
     banner("A) FEIGENBAUM MLP — TOPOLOGIA DINÂMICA")
+    torch.manual_seed(seed)
     model_f = FeigenbaumMLP(
         input_dim=128, hidden_dim=128, output_dim=6,
         max_hidden_layers=10, emit=False
@@ -147,8 +154,8 @@ def run(epochs=30):
     opt_f = optim.Adam(model_f.parameters(), lr=3e-4, weight_decay=1e-5)
 
     for epoch in range(epochs):
-        loss = train_epoch(model_f, train_loader, opt_f, criterion)
-        report = model_f.policy_step()
+        loss = train_epoch(model_f, train_loader_f, opt_f, criterion)
+        report = model_f.policy_step(optimizer=opt_f)
         acc = evaluate(model_f, val_loader)
         poe.register_cycle(report["alive_layers"], report["avg_entropy"])
 
@@ -167,6 +174,7 @@ def run(epochs=30):
     topo_f = model_f.topology_info()
 
     banner("B) MLP ESTÁTICA — TOPOLOGIA FIXA (3 camadas)")
+    torch.manual_seed(seed)
     model_s = nn.Sequential(
         nn.Linear(128, 128), nn.ReLU(),
         nn.Linear(128, 128), nn.ReLU(),
@@ -176,7 +184,7 @@ def run(epochs=30):
     opt_s = optim.Adam(model_s.parameters(), lr=3e-4, weight_decay=1e-5)
 
     for epoch in range(epochs):
-        train_epoch(model_s, train_loader, opt_s, criterion)
+        train_epoch(model_s, train_loader_s, opt_s, criterion)
         acc = evaluate(model_s, val_loader)
         history_s["acc"].append(acc)
         if (epoch + 1) % 5 == 0 or epoch == 0:
